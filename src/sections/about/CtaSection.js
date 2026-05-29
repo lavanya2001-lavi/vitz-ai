@@ -13,7 +13,7 @@ export default function CTASection() {
       className="relative overflow-hidden py-24 md:py-32"
     >
       {/* Background Glow */}
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />
 
       <div className="relative mx-auto max-w-5xl px-6 md:px-8">
         <motion.div

@@ -47,13 +47,13 @@ export default function HeroSection() {
     >
       {/* Top center blue glow */}
       <div
-        className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] -translate-x-1/2 rounded-full blur-[180px]"
+        className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full blur-[180px]"
         style={{ background: COLORS.blue10 }}
       />
 
       {/* Top right violet glow */}
       <div
-        className="pointer-events-none absolute -top-32 right-1/4 h-[500px] w-[500px] rounded-full blur-[150px]"
+        className="pointer-events-none absolute -top-32 right-1/4 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] rounded-full blur-[150px]"
         style={{ background: COLORS.violet10 }}
       />
 

@@ -41,11 +41,11 @@ export default function Footer() {
       {/* ── Background glow ──────────────────────────────────────────── */}
       <div className="pointer-events-none absolute inset-0">
         <div
-          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] rounded-full"
+          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] max-w-[100vw] h-[400px] rounded-full"
           style={{ background: "radial-gradient(ellipse, rgba(99,102,241,0.05) 0%, transparent 70%)", filter: "blur(60px)" }}
         />
         <div
-          className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full"
+          className="absolute top-0 right-0 w-[400px] max-w-[100vw] h-[400px] rounded-full"
           style={{ background: "radial-gradient(circle, rgba(168,85,247,0.04) 0%, transparent 70%)", filter: "blur(80px)" }}
         />
         {/* Noise */}

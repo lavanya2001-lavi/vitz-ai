@@ -55,12 +55,12 @@ export default function MediaShowcaseSection() {
       <motion.div
         animate={{ opacity: [0.5, 0.8, 0.5] }}
         transition={{ duration: 6, repeat: Infinity }}
-        className="pointer-events-none absolute left-1/2 top-0 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-[#8B5CF6]/10 blur-[180px]"
+        className="pointer-events-none absolute left-1/2 top-0 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full bg-[#8B5CF6]/10 blur-[180px]"
       />
       <motion.div
         animate={{ opacity: [0.3, 0.6, 0.3] }}
         transition={{ duration: 8, repeat: Infinity, delay: 2 }}
-        className="pointer-events-none absolute right-1/4 bottom-1/2 h-[400px] w-[400px] rounded-full bg-[#3B82F6]/5 blur-[150px]"
+        className="pointer-events-none absolute right-1/4 bottom-1/2 h-[400px] w-[400px] max-w-[100vw] max-h-[100vw] rounded-full bg-[#3B82F6]/5 blur-[150px]"
       />
 
       <div className="relative mx-auto max-w-7xl px-6 md:px-8">
