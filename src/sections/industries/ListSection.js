@@ -10,7 +10,7 @@ export default function ListSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}
-      className="bg-surface py-28 border-t border-border-default"
+      className="bg-surface py-16 md:py-20 border-t border-border-default"
     >
       <div className="mx-auto max-w-7xl px-6 md:px-8">
         <motion.div variants={staggerContainer} className="grid grid-cols-1 md:grid-cols-3 gap-5">

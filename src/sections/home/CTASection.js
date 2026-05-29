@@ -5,7 +5,7 @@ import { fadeUpVariant, staggerContainer, ambientPulseVariant } from "@/lib/moti
 
 export default function CTASection() {
   return (
-    <section className="relative overflow-hidden bg-[#09090B] py-40 border-t border-white/10">
+    <section className="relative overflow-hidden bg-[#09090B] py-20 md:py-24 border-t border-white/10">
       
       {/* Deep Immersive Core Glow */}
       <motion.div

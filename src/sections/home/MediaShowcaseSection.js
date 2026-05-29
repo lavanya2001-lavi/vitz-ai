@@ -49,7 +49,7 @@ export default function MediaShowcaseSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}
-      className="relative overflow-hidden border-t border-white/10 bg-[#09090B] py-32"
+      className="relative overflow-hidden border-t border-white/10 bg-[#09090B] py-16 md:py-20"
     >
       {/* Background Glows */}
       <motion.div

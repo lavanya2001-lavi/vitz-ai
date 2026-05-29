@@ -10,7 +10,7 @@ export default function SolutionsSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}
-      className="bg-[#09090B] py-32 border-t border-white/10"
+      className="bg-[#09090B] py-16 md:py-20 border-t border-white/10"
     >
       <div className="mx-auto max-w-7xl px-6 md:px-8">
         

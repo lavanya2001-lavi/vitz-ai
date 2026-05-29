@@ -43,7 +43,7 @@ export default function GrowthMindsetSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="relative bg-background py-24 md:py-32 overflow-hidden"
+      className="relative bg-background py-16 md:py-20 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-6 md:px-8">
         

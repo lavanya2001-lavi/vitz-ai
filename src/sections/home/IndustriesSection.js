@@ -67,7 +67,7 @@ export default function IndustriesSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}
-      className="relative overflow-hidden border-t border-white/10 bg-[#09090B] py-32"
+      className="relative overflow-hidden border-t border-white/10 bg-[#09090B] py-16 md:py-20"
     >
       {/* Background Glow */}
       <div className="absolute left-1/2 top-0 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full bg-[#3B82F6]/10 blur-[180px]" />

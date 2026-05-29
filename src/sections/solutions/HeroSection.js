@@ -9,7 +9,7 @@ export default function HeroSection() {
       initial="hidden"
       animate="visible"
       variants={staggerContainer}
-      className="relative overflow-hidden bg-background pt-36 pb-28 md:pt-44 md:pb-36 border-b border-border-default"
+      className="relative overflow-hidden bg-background pt-36 pb-16 md:pt-44 md:pb-20 border-b border-border-default"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />

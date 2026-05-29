@@ -205,7 +205,7 @@ export default function ConsultationSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-80px" }}
-      className="relative overflow-hidden py-28 md:py-36 border-t"
+      className="relative overflow-hidden py-16 md:py-20 border-t"
       style={{
         background: "#080808",
         borderColor: "rgba(255,255,255,0.06)",

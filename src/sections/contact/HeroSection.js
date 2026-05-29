@@ -16,7 +16,7 @@ export default function HeroSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="relative overflow-hidden pt-36 pb-28 md:pt-52 md:pb-40 border-b border-white/[0.06]"
+      className="relative overflow-hidden pt-36 pb-16 md:pt-48 md:pb-20 border-b border-white/[0.06]"
       style={{ background: "#080808" }}
     >
       {/* Google Fonts */}

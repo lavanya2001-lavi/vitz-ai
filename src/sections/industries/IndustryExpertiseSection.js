@@ -131,7 +131,7 @@ export default function IndustryExpertiseSection() {
 
   return (
     <section
-      className="relative overflow-hidden py-16 md:py-24 lg:py-28"
+      className="relative overflow-hidden py-12 md:py-16 lg:py-20"
       style={{ background: COLORS.black }}
     >
       {/* Ambient glows */}

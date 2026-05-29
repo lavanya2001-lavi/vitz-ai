@@ -226,7 +226,7 @@ function CaseStudyBlock({ project, index }) {
       initial="hidden"
       animate={isInView ? "visible" : "hidden"}
       variants={containerVariants}
-      className="relative grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-16 items-center py-20 xl:py-28"
+      className="relative grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-16 items-center py-12 xl:py-16"
     >
       {/* Subtle row divider */}
       {index > 0 && (
@@ -433,7 +433,7 @@ export default function FeaturedWork() {
         {/* Section header */}
         <motion.div
           ref={headerRef}
-          className="pt-28 xl:pt-36 pb-4"
+          className="pt-16 xl:pt-20 pb-4"
           initial={{ opacity: 0, y: 40 }}
           animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
@@ -488,7 +488,7 @@ export default function FeaturedWork() {
         </motion.div>
 
         {/* Projects */}
-        <div className="pb-28 xl:pb-36">
+        <div className="pb-16 xl:pb-20">
           {projects.map((project, index) => (
             <CaseStudyBlock key={project.id} project={project} index={index} />
           ))}

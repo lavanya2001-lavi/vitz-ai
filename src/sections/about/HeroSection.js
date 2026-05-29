@@ -16,7 +16,7 @@ export default function HeroSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="relative overflow-hidden bg-background pt-36 pb-28 md:pt-52 md:pb-40 border-b border-border-default"
+      className="relative overflow-hidden bg-background pt-36 pb-16 md:pt-48 md:pb-20 border-b border-border-default"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />
