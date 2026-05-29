@@ -136,7 +136,7 @@ export default function IndustryExpertiseSection() {
     >
       {/* Ambient glows */}
       <div
-        className="pointer-events-none absolute top-1/2 left-1/2 h-[500px] w-[500px] md:h-[700px] md:w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full blur-[180px]"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[500px] w-[500px] md:h-[700px] md:w-[700px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 -translate-y-1/2 rounded-full blur-[180px]"
         style={{ background: `rgba(41,121,255,0.05)` }}
       />
       <div

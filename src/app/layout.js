@@ -24,8 +24,8 @@ export default function RootLayout({ children }) {
   return (
     // No "dark" class — brand colors are always fixed via CSS variables.
     // color-scheme: dark is set in globals.css on html element.
-    <html lang="en" className={`${inter.variable} ${manrope.variable} antialiased`}>
-      <body className="min-h-screen flex flex-col bg-background text-foreground">
+    <html lang="en" className={`${inter.variable} ${manrope.variable} antialiased overflow-x-hidden`}>
+      <body className="min-h-screen flex flex-col bg-background text-foreground overflow-x-hidden w-full relative">
         <Navbar />
         <main className="flex-grow flex flex-col">
           {children}

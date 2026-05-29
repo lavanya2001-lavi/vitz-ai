@@ -19,9 +19,9 @@ export default function HeroSection() {
       className="relative overflow-hidden bg-background pt-36 pb-28 md:pt-52 md:pb-40 border-b border-border-default"
     >
       {/* Background Glow */}
-      <div className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />
+      <div className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />
 
-      <div className="pointer-events-none absolute -top-32 right-1/4 h-[500px] w-[500px] rounded-full bg-accent-purple/10 blur-[150px]" />
+      <div className="pointer-events-none absolute -top-32 right-1/4 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] rounded-full bg-accent-purple/10 blur-[150px]" />
 
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.08),transparent_60%)]" />
 

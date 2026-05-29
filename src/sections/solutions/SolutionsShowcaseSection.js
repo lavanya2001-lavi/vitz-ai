@@ -344,7 +344,7 @@ export default function SolutionsShowcaseSection() {
                       <p className="text-xs font-semibold tracking-widest uppercase mb-4" style={{ color: COLORS.white30 }}>
                         Key Benefits
                       </p>
-                      <div className="grid grid-cols-2 gap-3">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {current.benefits.map((b, i) => (
                           <motion.div
                             key={b}

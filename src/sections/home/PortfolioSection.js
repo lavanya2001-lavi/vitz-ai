@@ -74,7 +74,7 @@ export default function PortfolioSection() {
       className="relative overflow-hidden bg-[#09090B] py-32"
     >
       {/* Background Glow */}
-      <div className="absolute top-0 left-1/2 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-[#3B82F6]/10 blur-[180px]" />
+      <div className="absolute top-0 left-1/2 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full bg-[#3B82F6]/10 blur-[180px]" />
 
       <div className="relative mx-auto max-w-7xl px-6 md:px-8">
         {/* Header */}
@@ -136,7 +136,7 @@ export default function PortfolioSection() {
               </div>
 
               {/* Before/After Comparison */}
-              <div className="grid grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="space-y-3 p-4 rounded-xl bg-white/5 border border-white/10">
                   <p className="text-xs font-semibold text-zinc-500 uppercase tracking-wide">Before</p>
                   <ul className="space-y-2 text-sm text-zinc-300">

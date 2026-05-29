@@ -11,25 +11,25 @@ export default function HeroSection() {
       <motion.div
         variants={ambientPulseVariant}
         animate="animate"
-        className="pointer-events-none absolute top-0 left-1/4 h-[800px] w-[800px] rounded-full bg-[#3B82F6]/5 blur-[160px]"
+        className="pointer-events-none absolute top-0 left-1/4 h-[800px] w-[800px] max-w-[100vw] max-h-[100vw] rounded-full bg-[#3B82F6]/5 blur-[160px]"
       />
       <motion.div
         variants={ambientPulseVariant}
         animate="animate"
         style={{ animationDelay: "-4s" }}
-        className="pointer-events-none absolute top-40 right-1/4 h-[600px] w-[600px] rounded-full bg-[#8B5CF6]/5 blur-[140px]"
+        className="pointer-events-none absolute top-40 right-1/4 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] rounded-full bg-[#8B5CF6]/5 blur-[140px]"
       />
 
       {/* Subtle Orbit Rings */}
       <motion.div
         animate={{ rotate: 360 }}
         transition={{ duration: 90, repeat: Infinity, ease: "linear" }}
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[700px] w-[700px] rounded-full border border-[#3B82F6]/4"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[700px] w-[700px] max-w-[100vw] max-h-[100vw] rounded-full border border-[#3B82F6]/4"
       />
       <motion.div
         animate={{ rotate: -360 }}
         transition={{ duration: 120, repeat: Infinity, ease: "linear" }}
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[900px] w-[900px] rounded-full border border-[#8B5CF6]/3"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[900px] w-[900px] max-w-[100vw] max-h-[100vw] rounded-full border border-[#8B5CF6]/3"
       />
 
       {/* Floating Particles */}

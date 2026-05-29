@@ -26,19 +26,19 @@ export default function HeroSection() {
 
       {/* Primary centre glow — indigo */}
       <div
-        className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] -translate-x-1/2 rounded-full blur-[180px]"
+        className="pointer-events-none absolute top-0 left-1/2 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full blur-[180px]"
         style={{ background: "rgba(99,102,241,0.12)" }}
       />
 
       {/* Secondary offset glow — violet */}
       <div
-        className="pointer-events-none absolute -top-32 right-1/4 h-[500px] w-[500px] rounded-full blur-[150px]"
+        className="pointer-events-none absolute -top-32 right-1/4 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] rounded-full blur-[150px]"
         style={{ background: "rgba(139,92,246,0.07)" }}
       />
 
       {/* Bottom purple bleed */}
       <div
-        className="pointer-events-none absolute bottom-0 left-1/2 h-[300px] w-[700px] -translate-x-1/2 rounded-full blur-[120px]"
+        className="pointer-events-none absolute bottom-0 left-1/2 h-[300px] w-[700px] max-w-[100vw] -translate-x-1/2 rounded-full blur-[120px]"
         style={{ background: "rgba(168,85,247,0.06)" }}
       />
 

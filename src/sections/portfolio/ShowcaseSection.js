@@ -420,11 +420,11 @@ export default function FeaturedWork() {
         />
 
         {/* Scattered orbs */}
-        <div className="absolute top-[15%] left-[5%] w-[500px] h-[500px] rounded-full opacity-[0.04]"
+        <div className="absolute top-[15%] left-[5%] w-[500px] max-w-[100vw] h-[500px] max-h-[100vw] rounded-full opacity-[0.04]"
           style={{ background: "radial-gradient(circle, #6366f1, transparent 70%)", filter: "blur(80px)" }} />
-        <div className="absolute top-[50%] right-[5%] w-[400px] h-[400px] rounded-full opacity-[0.03]"
+        <div className="absolute top-[50%] right-[5%] w-[400px] max-w-[100vw] h-[400px] max-h-[100vw] rounded-full opacity-[0.03]"
           style={{ background: "radial-gradient(circle, #8b5cf6, transparent 70%)", filter: "blur(80px)" }} />
-        <div className="absolute bottom-[20%] left-[30%] w-[600px] h-[600px] rounded-full opacity-[0.025]"
+        <div className="absolute bottom-[20%] left-[30%] w-[600px] max-w-[100vw] h-[600px] max-h-[100vw] rounded-full opacity-[0.025]"
           style={{ background: "radial-gradient(circle, #3b82f6, transparent 70%)", filter: "blur(100px)" }} />
       </motion.div>
 

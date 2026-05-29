@@ -52,7 +52,7 @@ export default function AboutSection() {
       className="relative overflow-hidden border-t border-white/10 bg-[#09090B] py-32"
     >
       {/* Background Glow */}
-      <div className="absolute left-1/2 top-1/2 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#3B82F6]/10 blur-[180px]" />
+      <div className="absolute left-1/2 top-1/2 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#3B82F6]/10 blur-[180px]" />
 
       <div className="relative mx-auto max-w-7xl px-6 md:px-8">
         {/* Header */}

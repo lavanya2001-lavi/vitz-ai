@@ -11,7 +11,7 @@ export default function CTASection() {
       <motion.div
         variants={ambientPulseVariant}
         animate="animate"
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[800px] w-[800px] rounded-full bg-gradient-to-br from-[#3B82F6]/10 to-[#8B5CF6]/10 blur-[120px]"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[800px] w-[800px] max-w-[100vw] max-h-[100vw] rounded-full bg-gradient-to-br from-[#3B82F6]/10 to-[#8B5CF6]/10 blur-[120px]"
       />
 
       <div className="relative mx-auto max-w-4xl px-6 md:px-8 text-center z-10">

@@ -86,12 +86,12 @@ export default function AIAutomationSection() {
     >
       {/* Brand Glow — center */}
       <div
-        className="absolute left-1/2 top-1/2 h-[800px] w-[800px] -translate-x-1/2 -translate-y-1/2 rounded-full blur-[180px] pointer-events-none"
+        className="absolute left-1/2 top-1/2 h-[800px] w-[800px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 -translate-y-1/2 rounded-full blur-[180px] pointer-events-none"
         style={{ background: `rgba(41,121,255,0.06)` }}
       />
       {/* Violet bottom glow */}
       <div
-        className="absolute bottom-0 right-0 h-[400px] w-[400px] rounded-full blur-[120px] pointer-events-none"
+        className="absolute bottom-0 right-0 h-[400px] w-[400px] max-w-[100vw] max-h-[100vw] rounded-full blur-[120px] pointer-events-none"
         style={{ background: `rgba(124,58,237,0.07)` }}
       />
 

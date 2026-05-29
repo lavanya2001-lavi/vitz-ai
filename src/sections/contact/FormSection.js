@@ -221,9 +221,9 @@ export default function ConsultationSection() {
 
       {/* Background glows */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[400px] rounded-full blur-[140px]"
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] max-w-[100vw] h-[400px] rounded-full blur-[140px]"
           style={{ background: "rgba(99,102,241,0.08)" }} />
-        <div className="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full blur-[120px]"
+        <div className="absolute bottom-0 right-0 w-[400px] max-w-[100vw] h-[400px] rounded-full blur-[120px]"
           style={{ background: "rgba(168,85,247,0.05)" }} />
         <div
           className="absolute inset-0 opacity-[0.013]"
