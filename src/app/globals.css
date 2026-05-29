@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
+/*
+  VITZ.AI — Fixed Brand Color System
+  ====================================
+  Colors are hardcoded. Never switch based on system theme.
+  No prefers-color-scheme. No light mode. No dark mode toggle.
+  The brand is always matte dark + electric blue/violet.
+*/
+
+/* 1. Fixed Brand CSS Variables — always dark, no exceptions */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background:     #030303;
+  --foreground:     #F4F4F5;
+  --surface:        #09090B;
+  --card:           #0E0E11;
+  --text-primary:   #F4F4F5;
+  --text-secondary: #A1A1AA;
+  --border-default: #1F1F23;
+  --accent-primary: #3B82F6;
+  --accent-purple:  #8B5CF6;
+  --hover-state:    #27272A;
 }
 
+/* 2. Tailwind CSS v4 @theme — maps CSS vars to utility classes */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background:    var(--background);
+  --color-foreground:    var(--foreground);
+  --color-surface:       var(--surface);
+  --color-card:          var(--card);
+  --color-text-primary:  var(--text-primary);
+  --color-text-secondary:var(--text-secondary);
+  --color-border-default:var(--border-default);
+  --color-accent-primary:var(--accent-primary);
+  --color-accent-purple: var(--accent-purple);
+  --color-hover-state:   var(--hover-state);
+
+  /* Font System */
+  --font-heading: "Manrope", sans-serif;
+  --font-sans:    "Inter", sans-serif;
+  --font-mono:    "JetBrains Mono", "Fira Code", monospace;
+
+  /* Border Radius System */
+  --radius-xl:  12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+
+  /* Premium Shadow System */
+  --shadow-premium-card:  0 8px 30px rgba(0, 0, 0, 0.5);
+  --shadow-premium-hover: 0 20px 60px rgba(0, 0, 0, 0.7);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* 3. Base — always dark, no media query */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
+/* Selection */
+::selection {
+  background-color: rgba(59, 130, 246, 0.25);
+  color: var(--text-primary);
+}
+
+/* Premium thin scrollbar */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: var(--background); }
+::-webkit-scrollbar-thumb  { background: var(--border-default); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--hover-state); }

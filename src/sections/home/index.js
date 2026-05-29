@@ -1,0 +1,9 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as AboutSection } from "./AboutSection";
+export { default as SolutionsSection } from "./SolutionsSection";
+export { default as WhyChooseUsSection } from "./WhyChooseUsSection";
+export { default as BentoEcosystemSection } from "./BentoEcosystemSection";
+export { default as IndustriesSection } from "./IndustriesSection";
+export { default as PortfolioSection } from "./PortfolioSection";
+export { default as MediaShowcaseSection } from "./MediaShowcaseSection";
+export { default as CTASection } from "./CTASection";
