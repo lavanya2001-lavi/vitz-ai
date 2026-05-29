@@ -71,7 +71,7 @@ export default function PortfolioSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}
-      className="relative overflow-hidden bg-[#09090B] py-32"
+      className="relative overflow-hidden bg-[#09090B] py-16 md:py-20"
     >
       {/* Background Glow */}
       <div className="absolute top-0 left-1/2 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 rounded-full bg-[#3B82F6]/10 blur-[180px]" />

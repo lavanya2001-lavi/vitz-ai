@@ -10,7 +10,7 @@ export default function VisionMissionSection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="relative overflow-hidden bg-background py-24 md:py-32"
+      className="relative overflow-hidden bg-background py-16 md:py-20"
     >
       {/* Glow */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[500px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-purple/5 blur-[160px]" />
@@ -38,11 +38,11 @@ export default function VisionMissionSection() {
               </div>
             </div>
 
-            <h3 className="mt-8 font-heading text-3xl md:text-4xl font-bold leading-[1.1] text-text-primary">
+            <h3 className="mt-8 font-heading text-2xl md:text-3xl font-bold leading-[1.1] text-text-primary">
               Powering the next generation of digital-first businesses.
             </h3>
 
-            <p className="mt-6 text-lg leading-relaxed text-text-secondary">
+            <p className="mt-6 text-base leading-relaxed text-text-secondary">
               Our vision is to create a future where businesses can
               access technology, AI, marketing, and growth support
               through one connected ecosystem.
@@ -67,11 +67,11 @@ export default function VisionMissionSection() {
               </div>
             </div>
 
-            <h3 className="mt-8 font-heading text-3xl md:text-4xl font-bold leading-[1.1] text-text-primary">
+            <h3 className="mt-8 font-heading text-2xl md:text-3xl font-bold leading-[1.1] text-text-primary">
               Helping businesses launch, automate, scale, and grow.
             </h3>
 
-            <p className="mt-6 text-lg leading-relaxed text-text-secondary">
+            <p className="mt-6 text-base leading-relaxed text-text-secondary">
               We combine technology, artificial intelligence,
               marketing, and growth strategies into one ecosystem
               designed to create measurable business outcomes.

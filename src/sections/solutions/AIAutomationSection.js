@@ -81,7 +81,7 @@ export default function AIAutomationSection() {
 
   return (
     <section
-      className="relative overflow-hidden py-32"
+      className="relative overflow-hidden py-16 md:py-20"
       style={{ background: COLORS.black }}
     >
       {/* Brand Glow — center */}

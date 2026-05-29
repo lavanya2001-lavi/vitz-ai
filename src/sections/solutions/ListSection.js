@@ -111,7 +111,7 @@ export default function ListSection() {
 
   return (
     <section
-      className="relative overflow-hidden py-28"
+      className="relative overflow-hidden py-16 md:py-20"
       style={{ background: COLORS.black }}
     >
       {/* Center ambient glow */}

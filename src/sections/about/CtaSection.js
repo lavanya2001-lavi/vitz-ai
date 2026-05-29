@@ -10,7 +10,7 @@ export default function CTASection() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="relative overflow-hidden py-24 md:py-32"
+      className="relative overflow-hidden py-16 md:py-20"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] max-w-[100vw] max-h-[100vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-primary/10 blur-[180px]" />
@@ -22,14 +22,14 @@ export default function CTASection() {
         >
           <motion.span
             variants={fadeUpVariant}
-            className="text-xs font-semibold uppercase tracking-[0.3em] text-accent-primary"
+            className="text-[10px] font-semibold uppercase tracking-[0.3em] text-accent-primary"
           >
             Let’s Build Together
           </motion.span>
 
           <motion.h2
             variants={fadeUpVariant}
-            className="mt-6 font-heading text-4xl sm:text-5xl md:text-6xl font-bold tracking-[-0.04em] text-text-primary"
+            className="mt-6 font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-[-0.04em] text-text-primary"
           >
             Ready to Build
             <br />
@@ -38,7 +38,7 @@ export default function CTASection() {
 
           <motion.p
             variants={fadeUpVariant}
-            className="mt-6 max-w-2xl mx-auto text-lg leading-relaxed text-text-secondary"
+            className="mt-6 max-w-2xl mx-auto text-base leading-relaxed text-text-secondary"
           >
             From technology and AI to marketing and growth,
             Vitz.ai provides the ecosystem modern businesses

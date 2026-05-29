@@ -120,7 +120,7 @@ export default function SolutionsShowcaseSection() {
       />
 
       {/* Section header */}
-      <div className="relative z-10 px-8 md:px-16 lg:px-24 pt-24 pb-16 max-w-7xl mx-auto">
+      <div className="relative z-10 px-8 md:px-16 lg:px-24 pt-12 pb-8 max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
